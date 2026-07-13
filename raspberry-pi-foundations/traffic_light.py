@@ -2,7 +2,7 @@ from gpiozero import LED
 from time import sleep
 
 #LED PIN ASSIGNMENTS
-red = LED(17)
+red = LED(1)
 yellow = LED(27)
 green = LED(22)
 blue = LED(4)
