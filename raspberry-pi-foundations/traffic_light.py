@@ -5,6 +5,7 @@ from time import sleep
 red = LED(17)
 yellow = LED(27)
 green = LED(22)
+blue = LED(4)
 
 while True:
     #GREEN
@@ -25,3 +26,9 @@ while True:
     yellow.off()
     sleep(5)
     
+  #BLUE
+    green.off()
+    red.off()
+    yellow.off()
+    blue.on()
+    sleep(5)
