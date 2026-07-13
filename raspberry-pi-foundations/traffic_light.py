@@ -2,10 +2,9 @@ from gpiozero import LED
 from time import sleep
 
 #LED PIN ASSIGNMENTS
-red = LED(1)
+red = LED(17)
 yellow = LED(27)
 green = LED(22)
-blue = LED(4)
 
 while True:
     #GREEN
@@ -24,11 +23,4 @@ while True:
     green.off()
     red.on()
     yellow.off()
-    sleep(5)
-    
-  #BLUE
-    green.off()
-    red.off()
-    yellow.off()
-    blue.on()
     sleep(5)
